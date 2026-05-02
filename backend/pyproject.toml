@@ -1,0 +1,10 @@
+[project]
+name = "iot-gateway-backend"
+version = "0.1.0"
+description = "Secured IoT Data Gateway - Python Backend"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.128.1",
+    "cryptography>=42.0.0",
+    "pydantic>=2.0.0"
+]
