@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: iot-gateway-backend
+Version: 0.1.0
+Summary: Secured IoT Data Gateway - Python Backend
+Requires-Python: >=3.12
+Requires-Dist: fastapi[standard]>=0.128.1
+Requires-Dist: cryptography>=42.0.0
+Requires-Dist: pydantic>=2.0.0
